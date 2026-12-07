@@ -12,30 +12,33 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+1. Open Autodesk Fusion 360 and create a new design. 
+2. Select the XY plane and create a new sketch. 
+3. Draw a square shape using the Rectangle tool and apply the dimensions 30 mm × 
+30 mm.
+<img width="759" height="422" alt="image" src="https://github.com/user-attachments/assets/ba9dbea0-1240-416f-8739-cc910aea4f22" />
 
-### STEP-2:
-Select sketch option and choose create sketch
+4. Finish the sketch and use the Extrude command to give the tabletop a thickness of 4 mm.
+<img width="763" height="438" alt="image" src="https://github.com/user-attachments/assets/0e154bfe-fdd9-4f00-9e04-94eddd50e51a" />
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+5. Select the bottom face of the tabletop and create a new sketch for the table legs. 
+6. Draw four square profiles at the four corners of the tabletop. Each leg should have a 
+cross-section of 2 mm × 2 mm.
+<img width="764" height="425" alt="image" src="https://github.com/user-attachments/assets/6160ae43-8d6c-4b8a-b3e8-807b3b7f04ea" />
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+7. Finish the sketch and use the Extrude command to extend all four legs downward by 
+30 mm.
+<img width="771" height="439" alt="image" src="https://github.com/user-attachments/assets/db1586ba-f196-44e4-8b36-9a347dafeccf" />
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
-
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+8. Check that all four legs are properly connected to the tabletop. 
+9. Apply the required appearance and make any necessary adjustments to the model. 
+10. Save the completed 3D table model.
+   
 
 ## OUTPUT
+
+<img width="766" height="427" alt="image" src="https://github.com/user-attachments/assets/0772ef3b-3ce5-4679-be10-e3fad1d76a8d" />
+
 
 
 ## RESULT:
